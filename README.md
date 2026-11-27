@@ -1,35 +1,44 @@
-# Olá! 👋 Eu sou Fábio!
+# Olá! 👋 Eu sou o Fábio Farias
 
+### 👨‍💻 Desenvolvedor Front-end | Angular • TypeScript • Microfrontends • Multiplataforma
 
-## 👨‍💻 Desenvolvedor Front-end | Apaixonado por criar interfaces e experiências de usuário.
+Desenvolvedor Front-end desde **2021**, com foco na construção e evolução de aplicações web, mobile e desktop de alta escala. Atualmente atuo no ecossistema do **Medgrupo**, trabalhando com arquiteturas de microfrontends, bibliotecas compartilhadas de UI e entregas integradas de ponta a ponta.
 
-Sou um Desenvolvedor Front-end focado em transformar ideias em código limpo, interativo e responsivo. Atuando com desenvolvimento desde 2021, minha principal paixão é criar aplicações web utilizando as tecnologias mais modernas do ecossistema JavaScript.
-
-Acredito que o **trabalho em equipe** e a **troca de conhecimentos** são essenciais para o crescimento. Sou proativo, estou sempre aberto a feedbacks e em constante aprendizado para evoluir na minha carreira.
+Gosto de código sustentável, boa experiência de usuário, colaboração entre times e automação de processos de engenharia.
 
 ---
 
-### 🚀 Tecnologias e Ferramentas
+### 🧩 O que eu construo no dia a dia
+
+- **Microfrontends em escala:** desenvolvimento e manutenção de aplicações corporativas com **Angular** e **single-spa**.
+- **Design Systems & Bibliotecas UI:** padronização de componentes reutilizáveis, temas (light/dark) e documentação com **Storybook**.
+- **Apps Multiplataforma:** aplicações híbridas e desktop com **Ionic**, **Capacitor/Cordova** e **Electron**.
+- **Integração & Entrega Contínua:** pipelines de CI/CD com **GitHub Actions**, publicação em **AWS (S3 / CloudFront)** e integrações com APIs **.NET**.
+
+---
+
+### 🚀 Stack & Ferramentas
 
 | Categoria | Tecnologias |
-| --- | --- |
-| **Front-end** | `JavaScript` `TypeScript` `Angular` `Vue.js` `HTML5` `SCSS` |
-| **Ferramentas & Metodologias** | `Git` `GitHub` `Docker` `Scrum` `Kanban` |
+| :--- | :--- |
+| **Front-end** | `TypeScript` `JavaScript` `Angular` `Vue.js` `RxJS` `HTML5` `SCSS` |
+| **Arquitetura & UI** | `single-spa (Microfrontends)` `Angular Material` `Vuetify` `Storybook` `Design Systems` |
+| **Mobile & Desktop** | `Ionic` `Capacitor` `Cordova` `Electron` `PWA` |
+| **Qualidade & Testes** | `Jasmine / Karma` `Jest` `Cypress` `ESLint` `Prettier` `Stylelint` |
+| **Cloud, Back-end & DevOps** | `Git` `GitHub Actions` `Docker` `AWS (S3 / CloudFront)` `.NET / C# (integrações)` |
+| **Metodologias & Fluxo** | `Scrum` `Kanban` `Spec-Driven Development` `Engenharia assistida por IA` |
 
 ---
 
-### 🌱 No que estou focado atualmente:
+### 🌱 Foco Atual
 
-- Aprimorando minhas habilidades em **Angular** e **Vue.js**.
-- Estudando arquitetura de software para aplicações front-end escaláveis.
-- Focado em construir e otimizar aplicações de nível empresarial, utilizando tecnologia para solucionar desafios complexos e gerar valor para o negócio.
+- Evolução de arquiteturas de **microfrontends** e modernização de aplicações Angular.
+- **Desenvolvimento orientado a especificações** e workflows com agentes de IA para elevar qualidade e velocidade de entrega.
+- Padronização visual, acessibilidade e experiência do desenvolvedor (DX).
 
 ---
 
 ### 📫 Vamos nos conectar!
 
-Fique à vontade para entrar em contato. Adoraria trocar ideias e experiências!
-
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiostfr)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabiostfr)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabiostfr@gmail.com)
